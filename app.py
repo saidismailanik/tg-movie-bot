@@ -10,7 +10,7 @@ OWNER  = int(os.environ["OWNER_ID"])
 SECRET = os.environ["WEBHOOK_SECRET"]
 BASE   = os.environ["BASE_URL"].rstrip("/")   # e.g. https://your-project.vercel.app
 # Check the exact embed format on the site itself and adjust:
-PLAYER = os.environ.get("PLAYER_URL", "https://vidfast.vc/movie/{imdb}")
+PLAYER = os.environ.get("PLAYER_URL", "https://vidsrc.to/embed/movie/{imdb}")
 
 API = f"https://api.telegram.org/bot{TOKEN}"
 
