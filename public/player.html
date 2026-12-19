@@ -11,7 +11,7 @@
 </head>
 <body>
 <script>
-  const TEMPLATE = "https://vidsrc.to/embed/movie/{imdb}";   // keep in sync with PLAYER_URL
+  const TEMPLATE = "player.vidfast.vc/movie/{imdb}";   // keep in sync with PLAYER_URL
   const id = new URLSearchParams(location.search).get("id") || "";
   if (/^tt\d+$/.test(id)) {
     const f = document.createElement("iframe");
