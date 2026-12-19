@@ -29,7 +29,7 @@ def on_message(msg):
     chat_id = msg["chat"]["id"]
     q = (msg.get("text") or "").strip()
     if not q or q.startswith("/"):
-        tg("sendMessage", chat_id=chat_id, text="Send me a movie name.")
+        tg("sendMessage", chat_id=chat_id, text="Send me a movie name. Every movie are scraped from publicly available sources only. I am only connecting you to the source. Enjoy!")
         return
 
     results = tmdb("/search/movie", query=q).get("results", [])[:6]
